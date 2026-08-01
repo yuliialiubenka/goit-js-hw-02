@@ -13,7 +13,6 @@ goit-js-hw-02/
 │   └── task-4.js
 ├── .gitignore
 ├── .prettierrc
-├── favicon.ico
 ├── index.html
 └── README.md
 ```
